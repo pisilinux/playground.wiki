@@ -2,7 +2,7 @@
 
 ***
 
-* Test – After unit testing and performing a clean-room functional test of all changes in the “-test” stream, I deem all changes “release ready” and promote to the top bash-completion stream.
+* Test – After unit testing and performing a clean-room functional test of all changes in the “-test” stream, We deem all changes “release ready” and promotes to the top "-test" stream.
 
 ***
 
