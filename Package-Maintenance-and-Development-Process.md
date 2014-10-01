@@ -1,5 +1,6 @@
 
-Develop – After working in my private workspace on a unit of work for days, weeks, months, I promote to the “-test “stream. Then, continue working in the private workspace on the next set of work.
+
+Develop – After working in the private workspace on a unit of work for days, weeks, months, I promote to the “-test “stream. Then, continue working in the private workspace on the next set of work.
 
 Test – After unit testing and performing a clean-room functional test of all changes in the “-test” stream, I deem all changes “release ready” and promote to the top bash-completion stream.
 Release Candidate — The changes in the base stream represent a configuration that is good-enough to start a new codeline.
