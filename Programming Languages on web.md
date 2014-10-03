@@ -45,6 +45,10 @@ Python
         title="Porting to Python 3: An in-depth guide",
         url="http://python3porting.com/"
 
+        title="How to Think Like a Computer Scientist: Learning with Python",
+        url="http://openbookproject.net/thinkcs/python/english2e/index.html"
+
+
 Django
 
         title="Official Django Tutorial",
