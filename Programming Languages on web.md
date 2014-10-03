@@ -44,6 +44,9 @@ Django
         title="How to Tango with Django",
         url="http://www.tangowithdjango.com/"
 
+        title="Effective Django",
+        url="http://effectivedjango.com/"
+
 Other Frameworks
 
 
