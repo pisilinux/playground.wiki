@@ -56,8 +56,11 @@ C
         title="Official Django Tutorial",
         url="http://eprints.eemcs.utwente.nl/1077/02/book.pdf"
 
-        title="Django Rocks",
-        url="http://www.djangorocks.com/"
+        title="	The New C Standard ",
+        url="http://www.coding-guidelines.com/cbook/cbook1_2.pdf"
+
+        title="Learn C The Hard Way",
+        url="http://c.learncodethehardway.org/book/"
 
 
 
