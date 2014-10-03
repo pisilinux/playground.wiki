@@ -9,7 +9,7 @@ Python
         title="Learn Python in 10 Minutes",
         url="http://www.korokithakis.net/tutorials/python/"
 
-("Django")
+Django
 
         title="Official Django Tutorial",
         url="https://docs.djangoproject.com/en/1.5/intro/tutorial01/"
@@ -20,7 +20,7 @@ Python
         title="How to Tango with Django",
         url="http://www.tangowithdjango.com/"
 
-("Other Frameworks")
+Other Frameworks
 
 
         title="Bottle",
