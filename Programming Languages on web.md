@@ -36,6 +36,15 @@ Python
         title="Test-Driven Development with Python",
         url="http://chimera.labs.oreilly.com/books/1234000000754/index.html"
 
+        title="Python Scientific Lecture Notes",
+        url="http://scipy-lectures.github.io/"
+
+        title="The Art and Craft of Programming: Python Edition",
+        url="http://beastie.cs.ua.edu/cs150/book/index.html"
+
+        title="Porting to Python 3: An in-depth guide",
+        url="http://python3porting.com/"
+
 Django
 
         title="Official Django Tutorial",
