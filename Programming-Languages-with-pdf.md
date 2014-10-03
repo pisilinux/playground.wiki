@@ -1,5 +1,4 @@
 
-
 Python
 
         title="Learning to Program Using Python ",
@@ -10,3 +9,9 @@ Python
 
         title="Learning to Program with Python ",
         url="http://www.cs.uky.edu/~keen/115/Haltermanpythonbook.pdf"
+
+        title="Practical Programming in Python ",
+        url="https://launchpadlibrarian.net/165489933/PracticalProgrammingPython2014.pdf"
+
+        title="Python for Informatics: Exploring Information",
+        url="http://do1.dr-chuck.com/py4inf/EN-us/book.pdf"
