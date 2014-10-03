@@ -63,6 +63,9 @@ Django
         title="Effective Django",
         url="http://effectivedjango.com/"
 
+        title="The Definitive Guide to Django",
+        url="http://www.djangobook.com/en/2.0/index.html"
+
 Other Frameworks
 
 
