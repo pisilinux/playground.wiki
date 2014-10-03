@@ -1,6 +1,5 @@
 
 
-
 Python
 
         title="Learning to Program Using Python ",
@@ -9,11 +8,5 @@ Python
         title="Introduction to Programming Using Python",
         url="http://faculty.msmary.edu/heinold/Introduction_to_Programming_Using_Python_Heinold.pdf"
 
-        title="Learn Python the Hard Way",
-        url="http://learnpythonthehardway.org/book/"
-
-        title="A Byte of Python",
-        url="http://www.swaroopch.com/notes/python/"
-
-        title="Learn Python in 10 Minutes",
-        url="http://www.korokithakis.net/tutorials/python/"
+        title="Learning to Program with Python ",
+        url="http://www.cs.uky.edu/~keen/115/Haltermanpythonbook.pdf"
