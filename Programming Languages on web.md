@@ -48,6 +48,9 @@ Python
         title="How to Think Like a Computer Scientist: Learning with Python",
         url="http://openbookproject.net/thinkcs/python/english2e/index.html"
 
+        title="Dive Into Python ",
+        url="http://www.diveintopython.net/toc/index.html"
+
 
 Django
 
