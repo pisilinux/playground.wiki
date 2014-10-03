@@ -15,6 +15,12 @@ Python
         title="Learn Python in 10 Minutes",
         url="http://www.korokithakis.net/tutorials/python/"
 
+        title="Non-Programmer's Tutorial for Python 3",
+        url="http://en.wikibooks.org/wiki/Non-Programmer%27s_Tutorial_for_Python_3"
+
+        title="Python Programming",
+        url="http://en.wikibooks.org/wiki/Python_Programming"
+
 Django
 
         title="Official Django Tutorial",
