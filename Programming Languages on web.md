@@ -27,6 +27,9 @@ Python
         title="The Python Tutorial",
         url="https://docs.python.org/release/3.0.1/tutorial/"
 
+        title="Full Stack Python",
+        url="http://www.fullstackpython.com/table-of-contents.html"
+
 Django
 
         title="Official Django Tutorial",
