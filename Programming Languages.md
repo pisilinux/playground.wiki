@@ -1,4 +1,4 @@
-("Python")
+Python
 
         title="Official Python Tutorial",
         url="http://docs.python.org/2/tutorial/"
