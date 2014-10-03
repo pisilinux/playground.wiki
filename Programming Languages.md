@@ -6,7 +6,6 @@ Python
         title="How to Think like a Computer Scientist",
         url="http://www.greenteapress.com/thinkpython/"
 
-
         title="Learn Python the Hard Way",
         url="http://learnpythonthehardway.org/book/"
 
