@@ -20,3 +20,6 @@ Python
 
         title="Think Python: An Introduction to Software Design",
         url="http://www.greenteapress.com/thinkpython/thinkpython.pdf"
+
+        title="Functional C",
+        url="http://eprints.eemcs.utwente.nl/1077/02/book.pdf"
