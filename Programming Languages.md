@@ -21,6 +21,9 @@ Python
         title="Python Programming",
         url="http://en.wikibooks.org/wiki/Python_Programming"
 
+        title="The Python Tutorial",
+        url="https://docs.python.org/2/tutorial/index.html"
+
 Django
 
         title="Official Django Tutorial",
