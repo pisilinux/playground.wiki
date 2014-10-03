@@ -33,6 +33,9 @@ Python
         title="Python Cookbook",
         url="http://chimera.labs.oreilly.com/books/1230000000393/index.html"
 
+        title="Test-Driven Development with Python",
+        url="http://chimera.labs.oreilly.com/books/1234000000754/index.html"
+
 Django
 
         title="Official Django Tutorial",
