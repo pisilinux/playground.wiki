@@ -53,8 +53,8 @@ Python
 
 C
 
-        title="Official Django Tutorial",
-        url="http://eprints.eemcs.utwente.nl/1077/02/book.pdf"
+        title="Rook’s Guide to C++",
+        url="http://rooksguide.files.wordpress.com/2013/12/rooks-guide-isbn-version.pdf"
 
         title="	The New C Standard ",
         url="http://www.coding-guidelines.com/cbook/cbook1_2.pdf"
