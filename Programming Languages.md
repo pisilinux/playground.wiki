@@ -9,6 +9,9 @@ Python
         title="Learn Python the Hard Way",
         url="http://learnpythonthehardway.org/book/"
 
+        title="A Byte of Python",
+        url="http://www.swaroopch.com/notes/python/"
+
         title="Learn Python in 10 Minutes",
         url="http://www.korokithakis.net/tutorials/python/"
 
