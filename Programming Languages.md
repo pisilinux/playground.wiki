@@ -24,6 +24,9 @@ Python
         title="The Python Tutorial",
         url="https://docs.python.org/2/tutorial/index.html"
 
+        title="The Python Tutorial",
+        url="https://docs.python.org/release/3.0.1/tutorial/"
+
 Django
 
         title="Official Django Tutorial",
