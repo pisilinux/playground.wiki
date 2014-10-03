@@ -1,4 +1,3 @@
-
 Python
 
         title="Learning to Program Using Python ",
@@ -15,3 +14,9 @@ Python
 
         title="Python for Informatics: Exploring Information",
         url="http://do1.dr-chuck.com/py4inf/EN-us/book.pdf"
+
+        title="How To Write Your Own Software Using Python",
+        url="http://www.itmaybeahack.com/book/programming-2.6/latex/ProgrammingforNon-Programmers.pdf"
+
+        title="Think Python: An Introduction to Software Design",
+        url="http://www.greenteapress.com/thinkpython/thinkpython.pdf"
