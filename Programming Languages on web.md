@@ -30,6 +30,9 @@ Python
         title="Full Stack Python",
         url="http://www.fullstackpython.com/table-of-contents.html"
 
+        title="Python Cookbook",
+        url="http://chimera.labs.oreilly.com/books/1230000000393/index.html"
+
 Django
 
         title="Official Django Tutorial",
