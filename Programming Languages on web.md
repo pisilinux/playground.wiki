@@ -51,6 +51,15 @@ Python
         title="Dive Into Python ",
         url="http://www.diveintopython.net/toc/index.html"
 
+C
+
+        title="Official Django Tutorial",
+        url="http://eprints.eemcs.utwente.nl/1077/02/book.pdf"
+
+        title="Django Rocks",
+        url="http://www.djangorocks.com/"
+
+
 
 Django
 
