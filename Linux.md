@@ -13,3 +13,10 @@ http://akgul.bilkent.edu.tr/fta/fta-m2-admin_gnulinux-v1.pdf
 http://akgul.bilkent.edu.tr/fta/fta-m1-intro_to_FS-v1.pdf
 
 http://akgul.bilkent.edu.tr/fta/fta-m3-open_networks.pdf
+
+http://akgul.bilkent.edu.tr/fta/fta-m4-web_development.pdf
+
+http://akgul.bilkent.edu.tr/fta/fta-m5-economic_models.pdf
+
+
+
