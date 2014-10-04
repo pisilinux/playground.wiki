@@ -11,3 +11,13 @@ C
 
         title="Algoritma ve Programlama",
         url="http://www.yildiz.edu.tr/~ayten/algortimaveprogramlama_bolum1-2.pdf"
+
+        title="C++ Programlama",
+        url="http://www.ders-notum.com/1.pdf"
+
+        title="C Programlama Diline Giriş",
+        url="http://f1r4t.com/dosyalar/C_Programlama_Dili.pdf"
+
+
+        title="Algoritma ve Programlama",
+        url="http://www.yucalar.com/YZM1101/YZM1101-01.pdf"
