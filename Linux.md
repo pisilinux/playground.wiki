@@ -24,3 +24,4 @@ http://ftacademy.org/materials
 
 http://www.linuxtraining.co.uk/download/new_linux_course_modules.pdf
 
+http://mirror.linux.org.au/pub/linux/kernel/people/torvalds/thesis/torvalds97.pdf
