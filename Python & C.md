@@ -1,7 +1,7 @@
 Python
 
         title="Official Python Tutorial",
-        url="[http://docs.python.org/2/tutorial/]"
+        http://docs.python.org/2/tutorial
 
         title="How to Think like a Computer Scientist",
         [http://docs.python.org/2/tutorial/]
