@@ -23,3 +23,6 @@ Python
 
         title="Functional C",
         url="http://eprints.eemcs.utwente.nl/1077/02/book.pdf"
+
+        title="Think Python: How to Think Like a Computer Scientist",
+        url="http://www.greenteapress.com/thinkpython/thinkpython.pdf"
