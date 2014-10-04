@@ -22,4 +22,5 @@ http://akgul.bilkent.edu.tr/fta/fta-m5-economic_models.pdf
 
 http://ftacademy.org/materials
 
+http://www.linuxtraining.co.uk/download/new_linux_course_modules.pdf
 
