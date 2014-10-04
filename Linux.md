@@ -3,3 +3,11 @@ http://linux-training.be/files/books/LinuxTraining.pdf
 http://hilmi.trakya.edu.tr/ders_notlari/os/linux.pdf
 
 http://getgnu.org/dosya/Linux_Komut_Satiri.pdf
+
+http://akgul.bilkent.edu.tr/fta/fta-m2b-glbasic.pdf
+
+http://idak.gop.edu.tr/esmeray/UnderStandingKernel.pdf
+
+http://akgul.bilkent.edu.tr/fta/fta-m2-admin_gnulinux-v1.pdf
+
+http://akgul.bilkent.edu.tr/fta/fta-m1-intro_to_FS-v1.pdf
