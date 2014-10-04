@@ -18,6 +18,5 @@ C
         title="C Programlama Diline Giriş",
         url="http://f1r4t.com/dosyalar/C_Programlama_Dili.pdf"
 
-
         title="Algoritma ve Programlama",
         url="http://www.yucalar.com/YZM1101/YZM1101-01.pdf"
