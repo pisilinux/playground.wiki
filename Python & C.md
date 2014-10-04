@@ -4,7 +4,7 @@ Python
         http://docs.python.org/2/tutorial
 
         title="How to Think like a Computer Scientist",
-        [http://docs.python.org/2/tutorial/]
+        
 
         title="Learn Python the Hard Way",
         url="http://learnpythonthehardway.org/book/"
