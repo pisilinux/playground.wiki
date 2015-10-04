@@ -39,9 +39,9 @@ Ayhan Yalçınsoy
 
 [python-qt5](https://github.com/pisilinux/main/tree/master/programming/language/python/python-qt5)
 
-```xfce ``` 
+[xfce](https://github.com/pisilinux/contrib/tree/master/desktop/xfce)
 
-```lxqt ```
+[lxqt](https://github.com/pisilinux/contrib/tree/master/desktop/lxqt)
 
 
 
