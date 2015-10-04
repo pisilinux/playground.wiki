@@ -26,7 +26,7 @@ http://www.linuxtraining.co.uk/download/new_linux_course_modules.pdf
 
 http://mirror.linux.org.au/pub/linux/kernel/people/torvalds/thesis/torvalds97.pdf
 
-[Official Python Tutorial][http://docs.python.org/2/tutorial]
+[Official Python Tutorial](http://docs.python.org/2/tutorial)
 
         title="How to Think like a Computer Scientist",
         http://www.greenteapress.com/thinkpython/html/index.html
