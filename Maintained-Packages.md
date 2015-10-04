@@ -37,7 +37,7 @@ Ayhan Yalçınsoy
 
 [qt5](https://github.com/pisilinux/main/tree/master/desktop/toolkit/qt5)
 
-```python-qt5 ``` 
+[python-qt5](https://github.com/pisilinux/main/tree/master/programming/language/python/python-qt5)
 
 ```xfce ``` 
 
@@ -53,7 +53,7 @@ Stefan Gronewold
 
 Alihan Öztürk
 ---
-```Kde/application ```
+[kde.applications](https://github.com/pisilinux/main/tree/master/desktop/kde/application)
 
 
 
