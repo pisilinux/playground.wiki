@@ -1,7 +1,11 @@
 Ertuğrul Erata
 ---
 
-`Core ` ```kde/plasma ``` ```frameworks ``` ```Hardware.disk crypto ``` ```docker ```
+`Core` 
+`kde/plasma`
+`frameworks`
+`Hardware.disk crypto `
+`docker `
 
 
 Ayhan Yalçınsoy
