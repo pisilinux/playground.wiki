@@ -2,9 +2,9 @@ Yusuf Aydemir
 ---
 
 ```Kde.l10n ``` 
-```kde/plasma``` 
-```kde/framework``` 
-```kde/applications```
+```kde/plasma ``` 
+```kde/framework ``` 
+```kde/applications ```
 
 
 
