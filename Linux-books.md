@@ -28,8 +28,8 @@ http://mirror.linux.org.au/pub/linux/kernel/people/torvalds/thesis/torvalds97.pd
 
 [Official Python Tutorial](http://docs.python.org/2/tutorial)
 
-        title="How to Think like a Computer Scientist",
-        http://www.greenteapress.com/thinkpython/html/index.html
+[How to Think like a Computer Scientist](
+        http://www.greenteapress.com/thinkpython/html/index.html)
 
         title="Learn Python the Hard Way",
         url="http://learnpythonthehardway.org/book/"
