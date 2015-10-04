@@ -12,7 +12,7 @@ Yusuf Aydemir
 
 Ertuğrul Erata
 ---
-[Core](https://github.com/pisilinux/core)
+[core](https://github.com/pisilinux/core)
 
 [kde.plasma](https://github.com/pisilinux/main/tree/master/desktop/kde/plasma)
 
@@ -47,7 +47,7 @@ Ayhan Yalçınsoy
 
 Stefan Gronewold
 ---
-[Kde.l10n](https://github.com/pisilinux/main/tree/master/desktop/kde/l10n)
+[kde.l10n](https://github.com/pisilinux/main/tree/master/desktop/kde/l10n)
 
 
 
@@ -60,7 +60,7 @@ Alihan Öztürk
 
 Osman Erkan
 ---
-[Libreoffice](https://github.com/pisilinux/main/tree/master/office/libreoffice/libreoffice)
+[libreoffice](https://github.com/pisilinux/main/tree/master/office/libreoffice/libreoffice)
 
 [firefox](https://github.com/pisilinux/main/tree/master/network/web/firefox)
 
@@ -86,6 +86,6 @@ Berkay Gürsoy
 
 Vedat Demir
 ---
-[Chromium-browser](https://github.com/pisilinux/contrib/tree/master/network/web/chromium)
+[chromium-browser](https://github.com/pisilinux/contrib/tree/master/network/web/chromium)
 
 [pepperflash](https://github.com/pisilinux/main/tree/master/network/plugin/pepperflash)
