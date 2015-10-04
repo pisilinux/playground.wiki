@@ -8,7 +8,7 @@ Yusuf Aydemir
 
 [kde.applications](https://github.com/pisilinux/main/tree/master/desktop/kde/application)
 
-
+---
 
 Ertuğrul Erata
 ---
@@ -24,8 +24,7 @@ Ertuğrul Erata
 
 [docker](https://github.com/pisilinux/main/tree/master/hardware/virtualization/docker)
 
-
-
+---
 
 Ayhan Yalçınsoy
 ---
@@ -43,20 +42,19 @@ Ayhan Yalçınsoy
 
 [lxqt](https://github.com/pisilinux/contrib/tree/master/desktop/lxqt)
 
-
+---
 
 Stefan Gronewold
 ---
 [kde.l10n](https://github.com/pisilinux/main/tree/master/desktop/kde/l10n)
 
-
+---
 
 Alihan Öztürk
 ---
 [kde.applications](https://github.com/pisilinux/main/tree/master/desktop/kde/application)
 
-
-
+---
 
 Osman Erkan
 ---
@@ -70,22 +68,24 @@ Osman Erkan
 
 ```mate ```
 
-
+---
 
 Hakan Yıldız
 ---
 
 ```Mate ```
 
-
+---
 
 Berkay Gürsoy
 ---
 
-
+---
 
 Vedat Demir
 ---
 [chromium-browser](https://github.com/pisilinux/contrib/tree/master/network/web/chromium)
 
 [pepperflash](https://github.com/pisilinux/main/tree/master/network/plugin/pepperflash)
+
+---
