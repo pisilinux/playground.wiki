@@ -14,7 +14,7 @@ Ertuğrul Erata
 ---
 ```Core ``` 
 
-```kde/plasma ``` 
+[kde/plasma](https://github.com/pisilinux/main/tree/master/desktop/kde/plasma)
 
 ```kde/frameworks ``` 
 
