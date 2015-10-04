@@ -27,7 +27,19 @@ Ertuğrul Erata
 
 Ayhan Yalçınsoy
 ---
-```Kde/plasma``` ```kde/framework``` ```kde/applications``` ```qt5``` ```python-qt5``` ```xfce``` ```lxqt```
+```Kde/plasma``` 
+
+```kde/framework``` 
+
+```kde/applications``` 
+
+```qt5``` 
+
+```python-qt5``` 
+
+```xfce``` 
+
+```lxqt```
 
 
 
