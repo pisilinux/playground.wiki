@@ -1,7 +1,9 @@
 Yusuf Aydemir
 ---
+*Kde.l10n
 
 ```Kde.l10n ``` 
+
 ```kde/plasma ``` 
 ```kde/framework ``` 
 ```kde/applications ```
@@ -57,4 +59,3 @@ Berkay Gürsoy
 Vedat Demir
 ---
 ```Chromium-browser``` ```pepperflash```
-
