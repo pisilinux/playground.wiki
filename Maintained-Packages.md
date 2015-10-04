@@ -12,8 +12,15 @@ Yusuf Aydemir
 
 Ertuğrul Erata
 ---
+```Core ``` 
 
-```Core ``` ```kde/plasma ``` ```kde/frameworks ``` ```Hardware.disk crypto ``` ```docker ```
+```kde/plasma ``` 
+
+```kde/frameworks ``` 
+
+```Hardware.disk crypto ``` 
+
+```docker ```
 
 
 
