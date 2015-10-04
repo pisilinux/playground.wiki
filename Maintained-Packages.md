@@ -20,7 +20,7 @@ Ertuğrul Erata
 
 [Hardware.disk](https://github.com/pisilinux/main/tree/master/hardware/disk)
 
- [crypto](https://github.com/pisilinux/main/tree/master/util/crypt) 
+[crypto](https://github.com/pisilinux/main/tree/master/util/crypt) 
 
 [docker](https://github.com/pisilinux/main/tree/master/hardware/virtualization/docker)
 
@@ -35,7 +35,7 @@ Ayhan Yalçınsoy
 
 [kde.applications](https://github.com/pisilinux/main/tree/master/desktop/kde/application)
 
-```qt5 ``` 
+[qt5](https://github.com/pisilinux/main/tree/master/desktop/toolkit/qt5)
 
 ```python-qt5 ``` 
 
