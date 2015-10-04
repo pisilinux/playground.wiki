@@ -58,8 +58,15 @@ Alihan Öztürk
 
 Osman Erkan
 ---
+```Libreoffice ``` 
 
-```Libreoffice ``` ```firefox ``` ```thunderbird ``` ```calligra ``` ```mate ```
+```firefox ``` 
+
+```thunderbird ``` 
+
+```calligra ``` 
+
+```mate ```
 
 
 
