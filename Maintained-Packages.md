@@ -4,9 +4,9 @@ Yusuf Aydemir
 
 [kde.plasma](https://github.com/pisilinux/main/tree/master/desktop/kde/plasma)
 
-```kde.framework ``` 
+[kde.framework](https://github.com/pisilinux/main/tree/master/desktop/kde/framework)
 
-```kde/applications ```
+[kde/applications](https://github.com/pisilinux/main/tree/master/desktop/kde/application)
 
 
 
@@ -16,7 +16,7 @@ Ertuğrul Erata
 
 [kde.plasma](https://github.com/pisilinux/main/tree/master/desktop/kde/plasma)
 
-```kde/frameworks ``` 
+[kde.framework](https://github.com/pisilinux/main/tree/master/desktop/kde/framework)
 
 ```Hardware.disk crypto ``` 
 
@@ -29,9 +29,9 @@ Ayhan Yalçınsoy
 ---
 [kde.plasma](https://github.com/pisilinux/main/tree/master/desktop/kde/plasma)
 
-```kde/framework ``` 
+[kde.framework](https://github.com/pisilinux/main/tree/master/desktop/kde/framework)
 
-```kde/applications ``` 
+[kde/applications](https://github.com/pisilinux/main/tree/master/desktop/kde/application)
 
 ```qt5 ``` 
 
@@ -45,7 +45,7 @@ Ayhan Yalçınsoy
 
 Stefan Gronewold
 ---
-
+[Kde.l10n](https://github.com/pisilinux/main/tree/master/desktop/kde/l10n)
 
 
 
