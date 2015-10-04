@@ -12,13 +12,15 @@ Yusuf Aydemir
 
 Ertuğrul Erata
 ---
-```Core ``` 
+[Core](https://github.com/pisilinux/core)
 
 [kde.plasma](https://github.com/pisilinux/main/tree/master/desktop/kde/plasma)
 
 [kde.framework](https://github.com/pisilinux/main/tree/master/desktop/kde/framework)
 
-```Hardware.disk crypto ``` 
+[Hardware.disk](https://github.com/pisilinux/main/tree/master/hardware/disk)
+
+ [crypto](https://github.com/pisilinux/main/tree/master/util/crypt) 
 
 ```docker ```
 
