@@ -86,6 +86,6 @@ Berkay Gürsoy
 
 Vedat Demir
 ---
-```Chromium-browser ``` 
+[Chromium-browser](https://github.com/pisilinux/contrib/tree/master/network/web/chromium)
 
-```pepperflash ```
+[pepperflash](https://github.com/pisilinux/main/tree/master/network/plugin/pepperflash)
