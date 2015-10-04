@@ -84,7 +84,7 @@ Berkay Gürsoy
 
 Ömer Çakır
 ---
-```OpenCPN```
+```OpenCPN ```
 
 ---
 
