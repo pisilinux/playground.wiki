@@ -1,10 +1,10 @@
 Yusuf Aydemir
 ---
-```Kde.l10n ``` 
+[Kde.l10n](https://github.com/pisilinux/main/tree/master/desktop/kde/l10n)
 
-```kde/plasma ``` 
+[kde.plasma](https://github.com/pisilinux/main/tree/master/desktop/kde/plasma)
 
-```kde/framework ``` 
+```kde.framework ``` 
 
 ```kde/applications ```
 
@@ -14,7 +14,7 @@ Ertuğrul Erata
 ---
 ```Core ``` 
 
-[kde/plasma](https://github.com/pisilinux/main/tree/master/desktop/kde/plasma)
+[kde.plasma](https://github.com/pisilinux/main/tree/master/desktop/kde/plasma)
 
 ```kde/frameworks ``` 
 
@@ -27,7 +27,7 @@ Ertuğrul Erata
 
 Ayhan Yalçınsoy
 ---
-```Kde/plasma ``` 
+[kde.plasma](https://github.com/pisilinux/main/tree/master/desktop/kde/plasma)
 
 ```kde/framework ``` 
 
