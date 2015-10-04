@@ -82,6 +82,12 @@ Berkay Gürsoy
 
 ---
 
+Ömer Çakır
+---
+OpenCPN
+
+---
+
 Vedat Demir
 ---
 [chromium-browser](https://github.com/pisilinux/contrib/tree/master/network/web/chromium)
