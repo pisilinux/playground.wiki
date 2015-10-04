@@ -62,9 +62,9 @@ Osman Erkan
 ---
 [Libreoffice](https://github.com/pisilinux/main/tree/master/office/libreoffice/libreoffice)
 
-```firefox ``` 
+[firefox](https://github.com/pisilinux/main/tree/master/network/web/firefox)
 
-```thunderbird ``` 
+[thunderbird](https://github.com/pisilinux/main/tree/master/network/mail/thunderbird)
 
 ```calligra ``` 
 
