@@ -20,7 +20,7 @@ Ertuğrul Erata
 
 [hardware.disk](https://github.com/pisilinux/main/tree/master/hardware/disk)
 
-[crypto](https://github.com/pisilinux/main/tree/master/util/crypt) 
+[util.crypt](https://github.com/pisilinux/main/tree/master/util/crypt) 
 
 [docker](https://github.com/pisilinux/main/tree/master/hardware/virtualization/docker)
 
