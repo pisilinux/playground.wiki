@@ -1,12 +1,12 @@
 Yusuf Aydemir
 ---
-[Kde.l10n](https://github.com/pisilinux/main/tree/master/desktop/kde/l10n)
+[kde.l10n](https://github.com/pisilinux/main/tree/master/desktop/kde/l10n)
 
 [kde.plasma](https://github.com/pisilinux/main/tree/master/desktop/kde/plasma)
 
 [kde.framework](https://github.com/pisilinux/main/tree/master/desktop/kde/framework)
 
-[kde/applications](https://github.com/pisilinux/main/tree/master/desktop/kde/application)
+[kde.applications](https://github.com/pisilinux/main/tree/master/desktop/kde/application)
 
 
 
@@ -31,7 +31,7 @@ Ayhan Yalçınsoy
 
 [kde.framework](https://github.com/pisilinux/main/tree/master/desktop/kde/framework)
 
-[kde/applications](https://github.com/pisilinux/main/tree/master/desktop/kde/application)
+[kde.applications](https://github.com/pisilinux/main/tree/master/desktop/kde/application)
 
 ```qt5 ``` 
 
