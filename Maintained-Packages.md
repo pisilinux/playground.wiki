@@ -18,7 +18,7 @@ Ertuğrul Erata
 
 [kde.framework](https://github.com/pisilinux/main/tree/master/desktop/kde/framework)
 
-[Hardware.disk](https://github.com/pisilinux/main/tree/master/hardware/disk)
+[hardware.disk](https://github.com/pisilinux/main/tree/master/hardware/disk)
 
 [crypto](https://github.com/pisilinux/main/tree/master/util/crypt) 
 
