@@ -50,12 +50,6 @@ Stefan Gronewold
 
 ---
 
-Alihan Öztürk
----
-[kde.applications](https://github.com/pisilinux/main/tree/master/desktop/kde/application)
-
----
-
 Osman Erkan
 ---
 [libreoffice](https://github.com/pisilinux/main/tree/master/office/libreoffice/libreoffice)
@@ -67,6 +61,12 @@ Osman Erkan
 ```calligra ``` 
 
 ```mate ```
+
+---
+
+Alihan Öztürk
+---
+[kde.applications](https://github.com/pisilinux/main/tree/master/desktop/kde/application)
 
 ---
 
