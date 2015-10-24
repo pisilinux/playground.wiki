@@ -84,6 +84,12 @@ Hakan Yıldız
 
 ---
 
+Ali Algül
+---
+[kde.applications](https://github.com/pisilinux/main/tree/master/desktop/kde/application)
+
+---
+
 Berkay Gürsoy
 ---
 
