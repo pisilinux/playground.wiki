@@ -64,6 +64,13 @@ Osman Erkan
 
 ---
 
+Kamil Atlı
+---
+[kde.applications](https://github.com/pisilinux/main/tree/master/desktop/kde/application)
+
+---
+
+
 Alihan Öztürk
 ---
 [kde.applications](https://github.com/pisilinux/main/tree/master/desktop/kde/application)
