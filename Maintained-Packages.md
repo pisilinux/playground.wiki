@@ -92,10 +92,6 @@ Ali Algül
 
 ---
 
-Berkay Gürsoy
----
-
----
 
 Ömer Çakır
 ---
